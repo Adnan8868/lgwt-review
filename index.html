@@ -121,6 +121,18 @@
             </div>
 
             <div id="papersContainer" class="space-y-3.5"></div>
+            
+            <!-- Pagination Load More Container -->
+            <div id="loadMoreContainer" class="hidden pt-2 pb-4 text-center space-y-2">
+                <p id="paginationInfo" class="text-[11px] font-semibold text-slate-500">
+                    Showing 20 of 100 papers
+                </p>
+                <button id="loadMoreBtn" onclick="loadMorePapers()"
+                    class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-xl shadow-md transition-all cursor-pointer">
+                    <i class="fa-solid fa-angles-down"></i> Load More Papers
+                </button>
+            </div>
+            
         </section>
 
         <!-- Tab 2: Share Review Experience Form -->
